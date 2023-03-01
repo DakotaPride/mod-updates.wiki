@@ -20,3 +20,33 @@
 <p> As previously mentioned, Iron, Gold, and Plated all act as the tiers of regalia that you can craft. Iron is the lowest tier, and is what you will most likely end up starting out with. Once crafting an Iron Regalia with an effect, you will notice that it will take damage every few seconds while in your offhand. This is the case for all tiers of regalia, including Gold and Plated. You will also notice that its max durability is 1024. </p>
 
 <p> If the current durability of the regalia dips below roughly 60% (or, in this case, 615), then you will gain a debuff. This debuff only includes Weakness 1. However, if the durability goes below 25% (or 255) then you will not only gain an additional level of weakness, going up to Weakness 2, but you will also get a singular level of slowness. Again, this goes for all variations of regalia, but the actual durability value will vary between them. The percentage will roughly stay the same, however. </p>
+
+<div align="center">
+
+<br>
+
+<h3> Gold Regalia </h3>
+
+</div>
+
+<p> Not much is different aside from the durability values. This may change in later versions, but for now this is really all for the Gold Regalia. </p>
+
+<div align="center">
+
+<br>
+
+<h3> Plated Regalia </h3>
+
+</div>
+
+<p> Again, not much is different aside from the durability values, which are greatly increased. </p>
+
+<div align="center">
+
+<br>
+
+<h2> Upcoming Features (v0.3) </h2>
+
+</div>
+
+<p> An upcoming feature of 'Effective Regalia' is the introduction of Voided Regalia. This is a regalia that has no durability (may change upon release of v0.3) and provides resistance to certain mobs or types of damage. For example, Undead (Zombies or Skeletons) or Arachnids (Spiders and Cave Spiders) would be resisted depending on the regalia in your offhand. This is very much meant to be a late-game item, obtained by using semi-expensive ingredients. </p>
