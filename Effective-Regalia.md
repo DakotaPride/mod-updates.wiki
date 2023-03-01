@@ -50,3 +50,13 @@
 </div>
 
 <p> An upcoming feature of 'Effective Regalia' is the introduction of Voided Regalia. This is a regalia that has no durability (may change upon release of v0.3) and provides resistance to certain mobs or types of damage. For example, Undead (Zombies or Skeletons) or Arachnids (Spiders and Cave Spiders) would be resisted depending on the regalia in your offhand. This is very much meant to be a late-game item, obtained by using semi-expensive ingredients. </p>
+
+<br>
+
+<div align="center">
+
+<h2> What buffs do you get from Regalia? </h2>
+
+</div>
+
+<p> You can get several different effects from Regalia (while in your offhand)! This includes; Saturation, Night Vision, Jump Boost, Strength, Regeneration, or Slow Falling. You can obtain their respective regalia by using base regalia (iron, gold, or plated) alongside a relic (which can be crafted, though is planned to be found naturally in certain structures) and typically a smaller, much less expensive miscellaneous ingredient, such as string. </p>
