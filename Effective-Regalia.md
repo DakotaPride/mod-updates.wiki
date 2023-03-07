@@ -1,6 +1,5 @@
 <div align="center">
 
-<h1> Effective Regalia </h1>
 <h6> REI Fabric Suggested! </h6>
 
 <h2> What Does Effective Regalia Add Or Modify To the Game? </h2>
