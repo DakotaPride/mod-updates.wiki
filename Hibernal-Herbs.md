@@ -22,22 +22,72 @@
 
 <h4> Rosemary </h4>
 
-<h4>  </h4>
+<p> Rosemary can be used to craft Regenerative Blends as the core crafting ingredient, with the recipe requiring 2-3 rosemary along with a couple of other ingredients as well. It is also used to create Conflicting Blends, which are less heavy on rosemary, only requiring 1 rosemary per recipe. This is also the case for Alternative and Decaying Blends, which also only require 1 rosemary per recipe. </p>
 
-<h4>  </h4>
+<h4> Thyme </h4>
 
-<h4>  </h4>
+<p>  </p>
 
-<h4>  </h4>
+<h4> Tarragon </h4>
 
-<h4>  </h4>
+<p>  </p>
 
-<h4>  </h4>
+<h4> Chamomile </h4>
 
-<h4>  </h4>
+<p>  </p>
 
-<h4>  </h4>
+<h4> Chives </h4>
 
-<h4>  </h4>
+<p>  </p>
+
+<h4> Verbena </h4>
+
+<p>  </p>
+
+<h4> Sorrel </h4>
+
+<p>  </p>
+
+<h4> Marjoram </h4>
+
+<p>  </p>
+
+<h4> Chervil </h4>
+
+<p>  </p>
+
+<h4> Fennsel </h4>
+
+<p>  </p>
+
+<h4> Ceillis </h4>
+
+<p>  </p>
+
+<h4> Essitte </h4>
+
+<p>  </p>
+
+<h4> Punuel </h4>
+
+<p>  </p>
+
+<h4> Thyocielle </h4>
+
+<p>  </p>
+
+<h4> Fennkystral </h4>
+
+<p>  </p>
+
+<h4> [Forge Only] Bloforia </h4>
+
+<p>  </p>
+
+<h4> [Upcoming Version] Calendula </h4>
+
+<p>  </p>
+
+<h5> More Soon! </h5>
 
 </body>
