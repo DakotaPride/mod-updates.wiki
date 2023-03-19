@@ -24,13 +24,19 @@
 
 <p> Rosemary can be used to craft Regenerative Blends as the core crafting ingredient, with the recipe requiring 2-3 rosemary along with a couple of other ingredients as well. It is also used to create Conflicting Blends, which are less heavy on rosemary, only requiring 1 rosemary per recipe. This is also the case for Alternative and Decaying Blends, which also only require 1 rosemary per recipe. </p>
 
+<p> Rosemary (both pounded and non-pounded variants), alongside some other herbs, can also be used to make lime dye! </p>
+
 <h4> Thyme </h4>
 
-<p>  </p>
+<p> Thyme can be used as a crafting ingredient to make Regenerative Blends as a non-core ingredient. </p>
+
+<p> Thyme can be used to make green dye, adding an additional way of obtaining Green dye, as opposed to finding a desert of some kind! </p>
 
 <h4> Tarragon </h4>
 
-<p>  </p>
+<p> Tarragon is used as a crafting ingredient in Blindness Blends as a non-core ingredient. </p>
+
+<p> Tarragon... </p>
 
 <h4> Chamomile </h4>
 
