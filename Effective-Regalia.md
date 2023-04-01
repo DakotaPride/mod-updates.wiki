@@ -61,4 +61,8 @@
 
 <p> An upcoming feature of 'Effective Regalia' is the introduction of Voided Regalia. This is a regalia that has no durability (may change upon release of v0.3) and provides resistance to certain mobs or types of damage. For example, Undead (Zombies or Skeletons) or Arachnids (Spiders and Cave Spiders) would be resisted depending on the regalia in your offhand. This is very much meant to be a late-game item, obtained by using semi-expensive ingredients. </p>
 
+<br>
+
+<p> [2023-04-01] In v0.3, Effective Regalia will depend on the Trinkets API and the current relic system will be removed. Further documentation on this will be provided once the features are officially ready for release. </p>
+
 
