@@ -34,21 +34,25 @@
 
 <h4> Tarragon </h4>
 
-<p> Tarragon is used as a crafting ingredient in Blindness Blends as a non-core ingredient. </p>
+<p> Tarragon is used as a crafting ingredient in Shaded Blends as a non-core ingredient. </p>
 
-<p> Tarragon... </p>
+<p> Tarragon can be used to make lime dye, allowing the player to obtain lime dye without finding a desert first. </p>
 
 <h4> Chamomile </h4>
 
-<p>  </p>
+<p> Chamomile is used as a crafting ingredient in Dashing, Virulent, and Decaying Blends as a non-core ingredient, as well as being used in Diminished Blends as a core ingredient. </p>
+
+<p> Chamomile can also be used to create yellow dye. </p>
 
 <h4> Chives </h4>
 
-<p>  </p>
+<p> Chives can be used as a core ingredient in Shaded, Acceleration, and Sedating Blends, as well as in Observing, Conflicting, and Alternative Blends as a non-core ingredient. </p>
+
+<p> Chives are also used as a substitute to make blue dye. </p>
 
 <h4> Verbena </h4>
 
-<p>  </p>
+<p> Verbena can be used to make Incinerating, Regenerative, and Conflicting Blends as a non-core ingredient. </p>
 
 <h4> Sorrel </h4>
 
